@@ -10,7 +10,7 @@ GOOGLE_API_KEY = "AIzaSyAb2gXYTdGnihF3RSgng1B748TW-sH1di8"
 
 # Настройка Gemini
 genai.configure(api_key=GOOGLE_API_KEY)
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-pro')
 
 # Настройка бота
 bot = Bot(token=TELEGRAM_TOKEN)
